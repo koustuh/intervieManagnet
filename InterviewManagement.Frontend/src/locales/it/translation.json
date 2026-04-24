@@ -1,0 +1,118 @@
+{
+  "common": {
+    "welcome": "Bentornato,",
+    "loading": "Caricamento...",
+    "cancel": "Annulla",
+    "submit": "Invia",
+    "viewDetails": "Visualizza Dettagli",
+    "viewInterviews": "Visualizza Colloqui",
+    "noData": "Nessun dato disponibile"
+  },
+  "auth": {
+    "login": "Accedi",
+    "register": "Registrati",
+    "logout": "Esci",
+    "email": "Email",
+    "password": "Password",
+    "firstName": "Nome",
+    "lastName": "Cognome",
+    "phoneNumber": "Numero di Telefono",
+    "role": "Ruolo",
+    "candidate": "Candidato",
+    "hr": "Risorse Umane",
+    "admin": "Amministratore",
+    "superAdmin": "Super Amministratore",
+    "loginFailed": "Accesso fallito",
+    "registerFailed": "Registrazione fallita",
+    "dontHaveAccount": "Non hai un account? ",
+    "alreadyHaveAccount": "Hai già un account? ",
+    "registerHere": "Registrati qui",
+    "loginHere": "Accedi qui",
+    "loggingIn": "Accesso in corso...",
+    "registering": "Registrazione in corso..."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "myApplications": "Le Mie Candidature",
+    "interviews": "Colloqui",
+    "profile": "Profilo",
+    "candidates": "Candidati",
+    "reports": "Report",
+    "users": "Utenti",
+    "companies": "Aziende",
+    "audit": "Audit",
+    "scheduleInterview": "Pianifica Colloquio",
+    "upcomingInterviews": "Prossimi Colloqui",
+    "candidateFeedback": "Feedback Candidati"
+  },
+  "brand": {
+    "name": "Gestione Colloqui"
+  },
+  "unauthorized": {
+    "title": "Non Autorizzato",
+    "message": "Non hai il permesso di accedere a questa pagina.",
+    "goBack": "Torna alla Dashboard"
+  },
+  "candidateDashboard": {
+    "welcome": "Bentornato,",
+    "subtitle": "Gestisci le tue candidature e monitora i tuoi colloqui",
+    "totalApplications": "Candidature Totali",
+    "inProgress": "In Corso",
+    "offers": "Offerte",
+    "rejected": "Rifiutate",
+    "yourApplications": "Le Tue Candidature",
+    "newApplication": "+ Nuova Candidatura",
+    "noApplications": "Nessuna candidatura ancora. Creane una per iniziare!",
+    "loading": "Caricamento candidature..."
+  },
+  "hrDashboard": {
+    "title": "Dashboard HR",
+    "subtitle": "Gestisci colloqui e feedback dei candidati",
+    "upcomingInterviews": "Prossimi Colloqui",
+    "candidateFeedback": "Feedback Candidati",
+    "scheduleInterview": "Pianifica Colloquio",
+    "comingSoon": "funzionalità in arrivo..."
+  },
+  "adminDashboard": {
+    "title": "Dashboard Amministratore",
+    "subtitle": "Gestisci utenti, aziende e impostazioni di sistema",
+    "users": "Utenti",
+    "companies": "Aziende",
+    "auditLogs": "Log di Audit",
+    "userManagement": "Gestione Utenti",
+    "companyManagement": "Gestione Aziende",
+    "auditLogViewing": "Visualizzazione log di audit in arrivo..."
+  },
+  "applicationsPage": {
+    "title": "Le Mie Candidature",
+    "newApplication": "Nuova Candidatura",
+    "cancel": "Annulla",
+    "company": "Azienda",
+    "jobTitle": "Titolo di Lavoro",
+    "jobType": "Tipo di Lavoro",
+    "jobDescription": "Descrizione del Lavoro",
+    "submitApplication": "Invia Candidatura",
+    "noApplications": "Nessuna candidatura ancora. Clicca \"Nuova Candidatura\" per iniziare.",
+    "selectCompany": "Seleziona un'azienda",
+    "jobTitlePlaceholder": "es. Senior Software Engineer",
+    "jobDescriptionPlaceholder": "Breve descrizione del ruolo...",
+    "loading": "Caricamento..."
+  },
+  "status": {
+    "applied": "Candidato",
+    "shortlisted": "In Lista",
+    "interviewInProgress": "Colloquio in Corso",
+    "offerExtended": "Offerta Estesa",
+    "accepted": "Accettato",
+    "rejected": "Rifiutato",
+    "declined": "Rifiutata",
+    "withdrawn": "Ritirato"
+  },
+  "jobType": {
+    "fullTime": "Tempo Pieno",
+    "partTime": "Part Time",
+    "contract": "Contratto",
+    "internship": "Stage",
+    "freelance": "Freelance"
+  }
+}

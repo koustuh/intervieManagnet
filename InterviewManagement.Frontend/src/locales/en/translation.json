@@ -1,0 +1,118 @@
+{
+  "common": {
+    "welcome": "Welcome back,",
+    "loading": "Loading...",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "viewDetails": "View Details",
+    "viewInterviews": "View Interviews",
+    "noData": "No data available"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phoneNumber": "Phone Number",
+    "role": "Role",
+    "candidate": "Candidate",
+    "hr": "HR",
+    "admin": "Admin",
+    "superAdmin": "Super Admin",
+    "loginFailed": "Login failed",
+    "registerFailed": "Registration failed",
+    "dontHaveAccount": "Don't have an account? ",
+    "alreadyHaveAccount": "Already have an account? ",
+    "registerHere": "Register here",
+    "loginHere": "Login here",
+    "loggingIn": "Logging in...",
+    "registering": "Registering..."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "myApplications": "My Applications",
+    "interviews": "Interviews",
+    "profile": "Profile",
+    "candidates": "Candidates",
+    "reports": "Reports",
+    "users": "Users",
+    "companies": "Companies",
+    "audit": "Audit",
+    "scheduleInterview": "Schedule Interview",
+    "upcomingInterviews": "Upcoming Interviews",
+    "candidateFeedback": "Candidate Feedback"
+  },
+  "brand": {
+    "name": "Interview Management"
+  },
+  "unauthorized": {
+    "title": "Unauthorized",
+    "message": "You do not have permission to access this page.",
+    "goBack": "Go Back to Dashboard"
+  },
+  "candidateDashboard": {
+    "welcome": "Welcome back,",
+    "subtitle": "Manage your job applications and track your interview progress",
+    "totalApplications": "Total Applications",
+    "inProgress": "In Progress",
+    "offers": "Offers",
+    "rejected": "Rejected",
+    "yourApplications": "Your Applications",
+    "newApplication": "+ New Application",
+    "noApplications": "No applications yet. Create one to get started!",
+    "loading": "Loading applications..."
+  },
+  "hrDashboard": {
+    "title": "HR Dashboard",
+    "subtitle": "Manage interviews and candidate feedback",
+    "upcomingInterviews": "Upcoming Interviews",
+    "candidateFeedback": "Candidate Feedback",
+    "scheduleInterview": "Schedule Interview",
+    "comingSoon": "features coming soon..."
+  },
+  "adminDashboard": {
+    "title": "Admin Dashboard",
+    "subtitle": "Manage users, companies, and system settings",
+    "users": "Users",
+    "companies": "Companies",
+    "auditLogs": "Audit Logs",
+    "userManagement": "User Management",
+    "companyManagement": "Company Management",
+    "auditLogViewing": "Audit log viewing features coming soon..."
+  },
+  "applicationsPage": {
+    "title": "My Job Applications",
+    "newApplication": "New Application",
+    "cancel": "Cancel",
+    "company": "Company",
+    "jobTitle": "Job Title",
+    "jobType": "Job Type",
+    "jobDescription": "Job Description",
+    "submitApplication": "Submit Application",
+    "noApplications": "No applications yet. Click \"New Application\" to get started.",
+    "selectCompany": "Select a company",
+    "jobTitlePlaceholder": "e.g. Senior Software Engineer",
+    "jobDescriptionPlaceholder": "Brief description of the role...",
+    "loading": "Loading..."
+  },
+  "status": {
+    "applied": "Applied",
+    "shortlisted": "Shortlisted",
+    "interviewInProgress": "Interview In Progress",
+    "offerExtended": "Offer Extended",
+    "accepted": "Accepted",
+    "rejected": "Rejected",
+    "declined": "Declined",
+    "withdrawn": "Withdrawn"
+  },
+  "jobType": {
+    "fullTime": "Full Time",
+    "partTime": "Part Time",
+    "contract": "Contract",
+    "internship": "Internship",
+    "freelance": "Freelance"
+  }
+}
